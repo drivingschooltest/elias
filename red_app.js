@@ -196,8 +196,8 @@ function showResults() {
   document.getElementById("quizView").classList.add("hidden");
   document.getElementById("resultsView").classList.remove("hidden");
 
-  const phone = localStorage.getItem("quiz_phone") || "03865092 - 70581828";
-  document.getElementById("resultUser").textContent = `Hajj Brothers Driving School — ${phone}`;
+  const phone = localStorage.getItem("quiz_phone") || "78900023 - 03207220";
+  document.getElementById("resultUser").textContent = `Elias el Murr Driving School — ${phone}`;
 
   const passed = quiz.score >= 24;
 
@@ -276,9 +276,9 @@ function startNewExam() {
 }
 
 async function init() {
-  const phone = localStorage.getItem("quiz_phone") || "03865092 - 70581828";
+  const phone = localStorage.getItem("quiz_phone") || "78900023 - 03207220";
 
-  document.getElementById("userName").textContent = "Hajj Brothers Driving School";
+  document.getElementById("userName").textContent = "Elias el Murr Driving School";
   document.getElementById("userPhone").textContent = phone;
 
   QUESTIONS = await loadQuestions();
