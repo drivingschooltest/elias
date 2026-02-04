@@ -217,7 +217,7 @@ function showResults() {
   document.getElementById("resultsView").classList.remove("hidden");
 
   const phone = localStorage.getItem("quiz_phone") || "78900023 - 03207220";
-  document.getElementById("resultUser").textContent = `Elias el Murr Driving School — ${phone}`;
+  document.getElementById("resultUser").textContent = `Elias EL Murr Driving School — ${phone}`;
 
   const passed = quiz.score >= 24;
 
@@ -325,7 +325,7 @@ if (backBtn) {
 
   const phone = localStorage.getItem("quiz_phone") || "78900023 - 03207220";
 
-  document.getElementById("userName").textContent = "Elias el Murr Driving School";
+  document.getElementById("userName").textContent = "Elias EL Murr Driving School";
   document.getElementById("userPhone").textContent = phone;
 
   applyLangUI();
